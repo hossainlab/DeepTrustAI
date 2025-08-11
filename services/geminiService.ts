@@ -5,7 +5,7 @@ const API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
 
 const getGeminiClient = () => {
   if (!API_KEY) {
-    throw new Error("VITE_GEMINI_API_KEY environment variable not set. Please check your .env file.");
+    throw new Error("VITE_GEMINI_API_KEY environment variable not set. Please set it in your Netlify environment variables or .env file.");
   }
   return new GoogleGenAI({ apiKey: API_KEY });
 };

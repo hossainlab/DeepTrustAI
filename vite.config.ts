@@ -27,11 +27,8 @@ export default defineConfig(({ mode }) => {
       include: ['react', 'react-dom', '@google/genai']
     },
     
-    // Environment variable handling
-    define: {
-      'process.env.API_KEY': JSON.stringify(env.VITE_GEMINI_API_KEY || env.GEMINI_API_KEY),
-      'process.env.GEMINI_API_KEY': JSON.stringify(env.VITE_GEMINI_API_KEY || env.GEMINI_API_KEY)
-    },
+    // Environment variable handling - no need to redefine VITE_ variables
+    // Vite automatically handles VITE_ prefixed variables
     
     // Path resolution
     resolve: {
