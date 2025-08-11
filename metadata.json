@@ -1,0 +1,6 @@
+{
+  "name": "DeepTrust AI",
+  "description": "An AI-powered tool for public health officials in Bangladesh to detect, verify, and counter health misinformation using the Gemini API.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
